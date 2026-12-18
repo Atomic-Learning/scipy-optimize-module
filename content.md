@@ -1,0 +1,1 @@
+The module [`scipy.optimize`{.python}](https://docs.scipy.org/doc/scipy/reference/optimize.html) is a collection of functions which can find properties of functions, such as the maxima, minima, or roots.

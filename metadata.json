@@ -1,22 +1,18 @@
 {
-    "title": "",
-    "slug": "",
-    "description": "",
+    "title": "SciPy: The optimize Module",
+    "slug": "scipy-optimize-module",
+    "description": "An introduction to the scipy.optimize module as a collection of functions which allow interrogating functions, such as minmising, maximising, or finding roots.",
     "authors": [
-        "",
-        ""
+        "chris-cooling"
     ],
     "tags": [
-        "",
-        ""
+        "python",
+        "scipy"
     ],
-    "duration": 0,
+    "duration": 1,
     "prerequisites": [
-        "",
-        ""
+        "scipy-introduction"
     ],
     "related": [
-        "",
-        ""
     ]
 }
